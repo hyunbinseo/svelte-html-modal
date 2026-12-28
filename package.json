@@ -1,6 +1,6 @@
 {
 	"name": "svelte-html-modal",
-	"version": "5.2.0",
+	"version": "5.2.1",
 	"description": "Svelte modal component that utilizes the HTML dialog element",
 	"keywords": [
 		"svelte"
