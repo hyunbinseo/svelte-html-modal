@@ -2,6 +2,9 @@
 	"name": "svelte-html-modal",
 	"version": "5.2.0",
 	"description": "Svelte modal component that utilizes the HTML dialog element",
+	"keywords": [
+		"svelte"
+	],
 	"homepage": "https://github.com/hyunbinseo/svelte-html-modal#readme",
 	"bugs": {
 		"url": "https://github.com/hyunbinseo/svelte-html-modal/issues"
@@ -24,6 +27,7 @@
 	"types": "./dist/types/index.d.ts",
 	"svelte": "./dist/src/index.js",
 	"imports": {
+		"#lib": "./src/lib/index.js",
 		"#lib/*": "./src/lib/*"
 	},
 	"exports": {
