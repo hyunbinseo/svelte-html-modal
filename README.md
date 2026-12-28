@@ -188,7 +188,7 @@ Navigation drawer, slides in from the right:
 
 ## Component Props
 
-<!-- See dist/Modal.svelte.d.ts -->
+<!-- See dist/types/Modal.d.svelte.ts -->
 
 ```ts
 type Props = {
