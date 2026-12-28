@@ -184,6 +184,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      esm-env:
+        specifier: ^1.2.2
+        version: 1.2.2
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -215,9 +219,6 @@ importers:
       eslint-plugin-svelte:
         specifier: ^3.24.1
         version: 3.24.1(eslint@10.17.0)(svelte@5.63.0(@typescript-eslint/types@8.77.0))
-      esm-env:
-        specifier: ^1.2.2
-        version: 1.2.2
       globals:
         specifier: ^17.15.1
         version: 17.15.1

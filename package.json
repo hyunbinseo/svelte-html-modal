@@ -50,6 +50,9 @@
 		"test": "node --run test:e2e",
 		"test:e2e": "playwright test"
 	},
+	"dependencies": {
+		"esm-env": "^1.2.2"
+	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@playwright/test": "^1.66.1",
@@ -61,7 +64,6 @@
 		"eslint": "^10.17.0",
 		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-svelte": "^3.24.1",
-		"esm-env": "^1.2.2",
 		"globals": "^17.15.1",
 		"oxfmt": "^0.84.0",
 		"publint": "^0.3.25",
