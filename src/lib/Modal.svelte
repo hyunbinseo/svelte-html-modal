@@ -65,19 +65,21 @@
 		onclose?.(e);
 	}}
 	{ontransitionend}
-	onclick={!closeOnBackdropClick
-		? null
-		: (e) => {
-				if (!dialog) return;
-				if (e.currentTarget !== e.target) return;
-				const rect = dialog.getBoundingClientRect();
-				const isBackdropClick =
-					e.clientX < rect.left ||
-					e.clientX > rect.right ||
-					e.clientY < rect.top ||
-					e.clientY > rect.bottom;
-				if (isBackdropClick) dialog.close();
-			}}
+	onclick={
+		!closeOnBackdropClick
+			? null
+			: (e) => {
+					if (!dialog) return;
+					if (e.currentTarget !== e.target) return;
+					const rect = dialog.getBoundingClientRect();
+					const isBackdropClick =
+						e.clientX < rect.left ||
+						e.clientX > rect.right ||
+						e.clientY < rect.top ||
+						e.clientY > rect.bottom;
+					if (isBackdropClick) dialog.close();
+				}
+	}
 	class={className}
 >
 	{@render children?.()}
